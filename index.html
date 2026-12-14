@@ -199,7 +199,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .proj{background:var(--stone-light);border:1px solid #D9D1C4;box-shadow:0 10px 26px #6a4a2a14;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:opacity .3s,transform .3s}
 .proj[hidden]{display:none!important}
 .proj figure{margin:0;background:#fff;aspect-ratio:16/8;overflow:hidden;display:grid;place-items:center;position:relative}
-.proj figure img{width:100%;height:100%;object-fit:contain;padding:10px}
+.proj figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:10px}
 .proj figure.dark{background:#EFEBE4;border-bottom:1px solid #E2DBD0}
 .proj .in{padding:22px 22px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
 .proj .meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font:600 11px/1 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
@@ -465,7 +465,7 @@ body[data-mode="profession"] .reel{opacity:.3}
     </div>
     <div class="projects">
       <article class="proj" data-tags="ml" data-side="profession">
-        <figure><img src="assets/img/confusion_matrix.png" alt="Confusion matrix from the mammogram classifier" loading="lazy"></figure>
+        <figure><img src="assets/img/sample_mammograms.png" alt="Sample lesion images from the CBIS-DDSM mammogram dataset, labelled benign or malignant" loading="lazy"></figure>
         <div class="in">
           <div class="meta"><span>Health · MSc dissertation</span><span class="pill">PyTorch</span></div>
           <h3>Breast cancer detection with deep learning</h3>
