@@ -149,7 +149,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .passion-sec{background:var(--red);color:var(--on-red);overflow:hidden}
 .passion-sec .sec-head h2{font-stretch:58%;font-weight:800}
 .passion-sec .sec-head p{color:#FFE3D6}
-.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.reels{display:grid;grid-template-columns:repeat(3,minmax(0,300px));justify-content:space-between;gap:32px}
 .reel{display:flex;flex-direction:column;gap:12px;min-width:0}
 .phone{position:relative;aspect-ratio:9/16;max-width:100%;background:#000;border-radius:26px;padding:7px;box-shadow:0 0 0 2px #00000030,0 20px 40px #6a0e0040}
 .phone video{width:100%;height:100%;object-fit:cover;border-radius:20px;background:#111}
@@ -161,8 +161,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .reel h3{font:700 17px/1.25 var(--f-body)}
 .reel p{font-size:14px;color:#FFE3D6;line-height:1.45}
 .reel .who{font:600 11px/1 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:#fff;opacity:.85}
-@media (max-width:980px){.reels{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:460px){.reels{grid-template-columns:1fr 1fr;gap:14px}.phone{border-radius:18px;padding:5px}.phone video,.phone .play{border-radius:14px}.phone .play{inset:5px}}
+@media (max-width:980px){.reels{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;max-width:none}.reel{width:calc(50% - 11px)}}
+@media (max-width:460px){.reels{gap:14px}.reel{width:calc(50% - 7px)}.phone{border-radius:18px;padding:5px}.phone video,.phone .play{border-radius:14px}.phone .play{inset:5px}}
 
 .es{margin-top:88px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:48px;align-items:center}
 .es h3{font-size:clamp(40px,5.4vw,68px);font-weight:800;font-stretch:58%;text-transform:uppercase}
@@ -412,12 +412,6 @@ body[data-mode="profession"] .reel{opacity:.3}
         <span class="who">Made for Unite Students</span>
         <h3>Managing expenses as an international student</h3>
         <p>A scripted explainer: transport hacks, budget shopping, student discounts and the Blackbullion app for National Student Money Week.</p>
-      </article>
-      <article class="reel" data-side="passion">
-        <div class="phone"><video src="assets/video/es-christmas.mp4" poster="assets/video/es-christmas.jpg" preload="none" playsinline controls></video><button class="play" type="button" aria-label="Play Electric Shuffle Christmas reel"><span><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></button></div>
-        <span class="who">Electric Shuffle · Manchester</span>
-        <h3>Christmas at Electric Shuffle</h3>
-        <p>Bar team, live music and festive crowds, cut to the pace of a busy December night.</p>
       </article>
       <article class="reel" data-side="passion">
         <div class="phone"><video src="assets/video/es-summer.mp4" poster="assets/video/es-summer.jpg" preload="none" playsinline controls></video><button class="play" type="button" aria-label="Play Electric Shuffle venue reel"><span><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></button></div>
