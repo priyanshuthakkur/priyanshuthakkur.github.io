@@ -489,8 +489,8 @@ body[data-mode="profession"] .reel{opacity:.3}
         <div class="in">
           <div class="meta"><span>Finance</span><span class="pill">Python · SQL</span></div>
           <h3>Stock market data pipeline</h3>
-          <p>Pulls daily prices from a live REST API, cleans and structures them, loads them into a SQL database and answers questions with SQL and charts. Staged like production data infrastructure, scaled down to run on a laptop.</p>
-          <div class="methods"><span>REST API ingestion</span><span>pandas cleaning</span><span>SQL schema design</span><span>Aggregate queries</span><span>pytest</span></div>
+          <p>Pulls daily prices from a live REST API, cleans and structures them, loads them into a SQL database and answers questions with SQL and charts. It runs by itself every trading day on GitHub Actions: tests first, then the full pipeline, then fresh stats and charts published back to the repo.</p>
+          <div class="methods"><span>REST API ingestion</span><span>pandas cleaning</span><span>SQL schema design</span><span>Aggregate queries</span><span>GitHub Actions</span><span>Scheduled runs</span><span>pytest</span></div>
           <a class="gh" href="https://github.com/priyanshuthakkur/stock-market-data-pipeline" target="_blank" rel="noopener">View on GitHub ↗</a>
         </div>
       </article>
@@ -498,16 +498,16 @@ body[data-mode="profession"] .reel{opacity:.3}
         <figure class="dark">
           <div class="stages" aria-label="Project progress">
             <div class="stage done"><b>✓ Done</b>Ingestion: YouTube API to DuckDB</div>
-            <div class="stage"><b>Next</b>dbt models &amp; data tests</div>
-            <div class="stage"><b>Planned</b>Statistical analysis</div>
-            <div class="stage"><b>Planned</b>Streamlit dashboard + CI</div>
+            <div class="stage done"><b>✓ Done</b>dbt models, data tests &amp; CI</div>
+            <div class="stage"><b>Next</b>Statistical analysis</div>
+            <div class="stage"><b>Planned</b>Streamlit dashboard</div>
           </div>
         </figure>
         <div class="in">
           <div class="meta"><span>Social media · Where they meet</span><span class="pill wip">In progress</span></div>
           <h3>Social media engagement analytics</h3>
-          <p>An analytics engineering project on YouTube data from fitness and nutrition brands in the United Kingdom, asking what a social team cares about: which content drives engagement, and when should we post?</p>
-          <div class="methods"><span>YouTube Data API</span><span>DuckDB</span><span>dbt</span><span>Raw snapshot history</span><span>pytest</span></div>
+          <p>An analytics engineering project on YouTube data from fitness and nutrition brands in the United Kingdom, asking what a social team cares about: which content drives engagement, and when should we post? The data is modelled in dbt into engagement rates by format and posting time, with every build tested in CI.</p>
+          <div class="methods"><span>YouTube Data API</span><span>DuckDB</span><span>dbt</span><span>Data tests</span><span>GitHub Actions CI</span><span>pytest</span></div>
           <a class="gh" href="https://github.com/priyanshuthakkur/social-media-engagement-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
         </div>
       </article>
